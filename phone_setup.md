@@ -1,4 +1,22 @@
 # Phone
+
+- Add app icons to home screen: Uncheck
+- Screen timeout: 1 minute
+- Navigation mode: 3-button navigation
+- Use Night Light
+	- Schedule: Turns on from sunset to sunrise
+- Battery percentage
+- Wifi calling
+- Press & hold power button: Power menu
+- Change wallpaper to black
+- Swipe to access Google app: Uncheck
+- Use screen saver: Uncheck
+- Notifications -> Other -> Uncheck upcoming alarms
+- Volume buttons during alarm stop
+- Notification alert: Mallet
+- Alarm alert: Drip
+- Ringtone: Hotline
+
 ## Applications
 - Bottom row
 	- Google maps
